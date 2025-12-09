@@ -1,0 +1,35 @@
+Metadata-Version: 2.4
+Name: CNN_classifier
+Version: 0.0.0
+Summary: A small python package for CNN app
+Home-page: https://github.com/utkarshhzz/Kidney_disease_classification
+Author: utkarshhzz
+Author-email: unofficialutkarsh.06@gmail.com
+Project-URL: Bug Tracker, https://github.com/utkarshhzz/Kidney_disease_classification/issues
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: project-url
+Dynamic: summary
+
+# Kidney Disease Classification
+
+A CNN-based deep learning project for kidney disease classification.
+
+## Project Structure
+
+This project uses a modular approach with separate components for data ingestion, model training, and prediction pipeline.
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Run the application:
+```bash
+python app.py
+```
